@@ -1,0 +1,37 @@
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+button {
+  margin-left: 15em;
+  margin-top: 8em;
+  font-size: 2em;
+  position: absolute;
+  width: 3em;
+  justify-content: center;
+  background: rgb(60, 180, 135);
+  color: white;
+}
+
+#waveformtype {
+  margin-top: 6.9em;
+  margin-left: 4.5em;
+}
+
+#filtertype {
+  margin-top: 3.8em;
+  margin-left: 8.1em;
+}
+
+#waveformtype,
+#filtertype {
+  position: absolute;
+  font-size: 2em;
+  font-family: courier;
+  background: rgb(60, 180, 135);
+  color: white;
+  text-align: center;
+
+}
